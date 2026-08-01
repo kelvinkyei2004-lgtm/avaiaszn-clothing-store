@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/shipping-policy",
+      "destination": "/"
+    },
+    {
+      "source": "/refund-policy",
+      "destination": "/"
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/"
+    },
+    {
+      "source": "/terms-and-conditions",
+      "destination": "/"
+    }
+  ]
+} 
