@@ -1,16 +1,78 @@
-# React + Vite
+# AVAIASZN Clothing Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack e-commerce clothing website developed for a real client to showcase and sell clothing products online.
 
-Currently, two official plugins are available:
+## Live Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 https://www.avaiaszn.store
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Overview
 
-## Expanding the ESLint configuration
+This project was built from scratch without using website templates. I worked directly with the client to gather requirements, design the user interface, implement features, deploy the application, and continue maintaining the website.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Technologies
+
+- React
+- JavaScript (ES6+)
+- Firebase
+- EmailJS
+- Paystack
+- Vite
+- Vercel
+
+---
+
+## Features
+
+- Responsive design
+- Product catalog
+- Shopping experience
+- Email notifications
+- Secure Paystack payment integration
+- Firebase backend integration
+- Mobile-friendly layout
+
+---
+
+## My Responsibilities
+
+- Designed the user interface
+- Developed the frontend using React
+- Integrated Firebase services
+- Implemented EmailJS functionality
+- Added Paystack payment processing
+- Deployed the application using Vercel
+- Maintain and update the website based on client requests
+
+---
+
+## Installation
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+## Live Demo
+
+https://www.avaiaszn.store
+
+---
+
+## Author
+
+**Kelvin Kyei Baffour**
+
+Computer Information Systems / Software Development Student
+
+GitHub:
+https://github.com/kelvinkyei2004-lgtm
+
+LinkedIn:
+https://www.linkedin.com/in/kelvin-kyei-baffour-77b3a3425/
