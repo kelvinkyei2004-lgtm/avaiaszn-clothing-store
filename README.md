@@ -1,56 +1,92 @@
 # AVAIASZN Clothing Store
 
-A full-stack e-commerce clothing website developed for a real client to showcase and sell clothing products online.
+![React](https://img.shields.io/badge/React-19-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)
+![Firebase](https://img.shields.io/badge/Firebase-Backend-orange)
+![Vercel](https://img.shields.io/badge/Deployed-Vercel-black)
 
-## Live Website
+A production-ready full-stack clothing e-commerce website developed for a real client.
 
-🌐 https://www.avaiaszn.store
-
----
-
-## Overview
-
-This project was built from scratch without using website templates. I worked directly with the client to gather requirements, design the user interface, implement features, deploy the application, and continue maintaining the website.
+🌐 **Live Website**
+https://www.avaiaszn.store
 
 ---
 
-## Technologies
+# Features
+
+- User authentication
+- Shopping cart
+- Product search
+- Checkout system
+- Secure Paystack payment integration
+- Email notifications using EmailJS
+- Firebase backend
+- Order tracking
+- Responsive mobile-friendly interface
+- Client-managed clothing catalog
+
+---
+
+# Tech Stack
+
+### Frontend
 
 - React
-- JavaScript (ES6+)
+- JavaScript (ES6)
+- CSS
+- Vite
+
+### Backend & Services
+
 - Firebase
 - EmailJS
 - Paystack
-- Vite
+
+### Deployment
+
 - Vercel
 
 ---
 
-## Features
+# My Role
 
-- Responsive design
-- Product catalog
-- Shopping experience
-- Email notifications
-- Secure Paystack payment integration
-- Firebase backend integration
-- Mobile-friendly layout
+I designed and developed the application from scratch while collaborating directly with the client.
 
----
+Responsibilities included:
 
-## My Responsibilities
-
-- Designed the user interface
-- Developed the frontend using React
-- Integrated Firebase services
-- Implemented EmailJS functionality
-- Added Paystack payment processing
-- Deployed the application using Vercel
-- Maintain and update the website based on client requests
+- UI/UX Design
+- Frontend Development
+- Firebase Integration
+- Payment Integration
+- Email Automation
+- Deployment
+- Website Maintenance
+- Bug Fixing
+- Feature Development
 
 ---
 
-## Installation
+# Screenshots
+
+## Home Page
+
+(Add screenshot)
+
+---
+
+## Products
+
+(Add screenshot)
+
+---
+
+## Shopping Cart
+
+(Add screenshot)
+
+---
+
+# Installation
 
 ```bash
 npm install
@@ -59,7 +95,7 @@ npm run dev
 
 ---
 
-## Live Demo
+# Live Demo
 
 https://www.avaiaszn.store
 
@@ -67,12 +103,12 @@ https://www.avaiaszn.store
 
 ## Author
 
-**Kelvin Kyei Baffour**
+Kelvin Kyei Baffour
 
 Computer Information Systems / Software Development Student
 
-GitHub:
+GitHub
 https://github.com/kelvinkyei2004-lgtm
 
-LinkedIn:
+LinkedIn
 https://www.linkedin.com/in/kelvin-kyei-baffour-77b3a3425/
