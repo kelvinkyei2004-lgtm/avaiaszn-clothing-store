@@ -70,19 +70,22 @@ Responsibilities included:
 
 ## Home Page
 
-(Add screenshot)
+<img width="1920" height="1020" alt="Screenshot 2026-08-01 211723" src="https://github.com/user-attachments/assets/f03bfce9-b9cc-4faa-9a75-e2720102fa9d" />
+
 
 ---
 
 ## Products
 
-(Add screenshot)
+<img width="1920" height="1020" alt="Screenshot 2026-08-01 211746" src="https://github.com/user-attachments/assets/1f091bf9-bf58-4b4e-890a-707c5cc9417b" />
+
 
 ---
 
 ## Shopping Cart
 
-(Add screenshot)
+<img width="1920" height="1020" alt="Screenshot 2026-08-01 211806" src="https://github.com/user-attachments/assets/8416b439-12f9-411e-b68c-648200e2a247" />
+
 
 ---
 
